@@ -1,0 +1,116 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.opendb
+*.VC.opendb
+*.sdf
+*.jfm
+*.pfx
+*.resharper
+*.dbmdl
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.log
+
+# NuGet
+*.nupkg
+*.cache
+*.nupkg.metadata
+*.nupkg.sha512
+*.snupkg
+# Packages
+packages/
+# Workarounds for https://github.com/NuGet/Home/issues/4890
+**/[Bb]in
+**/[Oo]bj
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# misc
+[Tt]humbs.db
+*.bak
+*.orig
+*.pyc
+*.swp
+*.~
+~*
+
+# Project files
+*.csproj
+*.user
+*.vshost
+*.vspscc
+*.pgp
+*.rsp
+*.sbr
+*.tlb
+*.tlh
+*.tmp
+*.tmplib
+*.tlog
+*.trx
+*.vsmdi
+*.webtest
+*.testsettings
+*.orderedtest
+*.nativecodegeneration.txt
+*.ruleset
+
+# Cpp files
+*.pch
+*.lib
+*.exp
+*.ilk
+*.obj
+*.pdb
+*.pgc
+*.pgd
+*.pgi
+*.snc
+*.scc
+*.manifest
+*.res
+*.aps
+*.bsc
+*.ncb
+*.rcproj
+*.filters
+*.user
+*.vcxproj
+*.vcxproj.filters
+
+# Source control
+*.user
+
+# OSX
+.DS_Store
+
+# ReSharper
+*.ReSharper
+*.DotSettings
+
+# gtest
+gtest/
+
+# NUnit
+*.nunit
+
+# MyGet
+.myget/
+
+# xunit
+xunit.runner.json
